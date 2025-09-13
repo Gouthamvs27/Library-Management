@@ -1,0 +1,39 @@
+{
+  "name": "library-management-system",
+  "version": "1.0.0",
+  "description": "A comprehensive library management system.",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "install:backend": "npm install --prefix backend",
+    "install:frontend": "npm install --prefix frontend",
+    "install:all": "npm run install:backend && npm run install:frontend",
+    "start:backend": "npm start --prefix backend",
+    "start:frontend": "npm start --prefix frontend",
+    "dev:backend": "npm run dev --prefix backend",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "build:backend": "npm run build --prefix backend",
+    "build:frontend": "npm run build --prefix frontend",
+    "test": "npm test --prefix backend && npm test --prefix frontend",
+    "lint": "npm run lint --prefix backend && npm run lint --prefix frontend",
+    "backend:migration:generate": "npm run migration:generate --prefix backend --",
+    "backend:migration:run": "npm run migration:run --prefix backend"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/your-username/library-management-system.git"
+  },
+  "keywords": [
+    "react",
+    "nodejs",
+    "express",
+    "typescript",
+    "postgresql",
+    "typeorm"
+  ],
+  "author": "Your Name",
+  "license": "ISC"
+}
